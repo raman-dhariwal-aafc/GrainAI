@@ -1,0 +1,6 @@
+{
+  "name": "GrainAI",
+  "description": "Grain classification and quality estimation using machine learning and custom correction factors.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
